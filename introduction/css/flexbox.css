@@ -1,45 +1,6 @@
-.container {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 16px;
-    background-color: #eaf2f8;
-}
-
-.container > div {
-    box-sizing: border-box;
-    padding: 16px;
-    background-color: #f1f1f1;
-    color: #222;
-}
-
-.profile,
-.gallery,
-.contact {
-    width: 100%;
-}
-
-.profile {
-    background-color: #173b63;
-    color: white;
-}
-
-.profile img {
-    max-width: 100%;
-    height: auto;
-}
-
-.gallery {
+.container_flex {
     display: flex;
     flex-wrap: wrap;
+    justify-content: space-evenly;
     gap: 10px;
-}
-
-.gallery img {
-    max-width: 100%;
-    height: 200px;
-    object-fit: cover;
-}
-
-.contact {
-    text-align: center;
 }
