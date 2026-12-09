@@ -1,15 +1,48 @@
 .container {
-  display: grid;
-  grid-template-columns: auto auto auto;
-  grid-template-rows: 80px 200px;  
-  background-color: dodgerblue;
-  padding: 5px;
-  gap: 5px;  
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 16px;
+    background-color: #eaf2f8;
 }
-.container div {
-  background-color: #f1f1f1;
-  color:#000;
-  padding: 10px;
-  font-size: 30px;
-  text-align: center;
+
+.container > div {
+    padding: 16px;
+    background-color: #f1f1f1;
+    color: #222;
+}
+
+.profile,
+.gallery,
+.contact {
+    grid-column: 1 / -1;
+}
+
+.profile {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    align-items: center;
+    gap: 24px;
+    background-color: #173b63;
+    color: white;
+}
+
+.profile img {
+    max-width: 100%;
+    height: auto;
+}
+
+.gallery {
+    text-align: center;
+}
+
+.gallery img {
+    height: 200px;
+    margin: 5px;
+}
+
+.contact {
+    text-align: center;
 }
