@@ -1,33 +1,20 @@
 body {
   background-color: #04002c;
+  color: white;
 }
 
-:root {
-  /* Main colors */
-  --bs-primary: #FFC928;
-  --bs-primary-rgb: 255, 201, 40;
-  --bs-primary-bg: #FFC928;
-  --bs-primary-fg: #FFC928;
-  --bs-primary-contrast: #111315;
+.my-header {
+  position: sticky;
+  justify-content: space-between;
+  top: 0;
+  z-index: 1000;
 
-  --bs-secondary: #3478F6;
-  --bs-secondary-rgb: 52, 120, 246;
+  color: white;
 
-  /* Background and text */
-  --bs-body-bg: #081A3A;
-  --bs-body-color: #F5F4EE;
+  padding: 15px 30px;
+  height:30px;
 }
 
-.navbar .nav-link {
-  color: #F5F4EE;
-  font-weight: 500;
-  padding-inline: 1.1rem;
-}
-
-.navbar .nav-pills .nav-link.active,
-.navbar .nav-pills .nav-link.active:hover,
-.navbar .nav-pills .nav-link.active:focus {
-  background-color: #FFC928;
-  color: #111315;
-  border-radius: 999px;
+section {
+    scroll-margin-top: 90px;
 }
