@@ -1,0 +1,16 @@
+body {
+  background-color: #04002c;
+}
+
+:root {
+    /* Main colors */
+    --bs-primary: #FFC928;
+    --bs-primary-rgb: 255, 201, 40;
+
+    --bs-secondary: #3478F6;
+    --bs-secondary-rgb: 52, 120, 246;
+
+    /* Background and text */
+    --bs-body-bg: #081A3A;
+    --bs-body-color: #F5F4EE;
+}
