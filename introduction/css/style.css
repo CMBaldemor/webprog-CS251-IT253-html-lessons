@@ -298,10 +298,18 @@ section {
   flex: 1.2;
 }
 
+.about-text h2 {
+  color: #FFC928;
+}
+
 .about-text p {
   margin-top: 14px;
   line-height: 1.65;
-  color: rgba(245, 244, 238, 0.88);
+  color: #04002c80;
+}
+
+.my-card .about-text {
+  background-color: white;
 }
 
 /* Right-side Card */
