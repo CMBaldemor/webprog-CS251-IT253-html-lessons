@@ -175,9 +175,8 @@ body {
   padding: 90px 24px;
   scroll-margin-top: 80px;
   background-color: rgba(4, 0, 44, 0.5);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
 }
 
 .section-header {
