@@ -383,6 +383,8 @@ section {
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
   transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
@@ -645,7 +647,10 @@ section {
   .project-grid {
     grid-template-columns: 1fr;
   }
-
+  #project .project-card img {
+    align-self: center;
+    max-height: 40vh;
+  }
   .gallery-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-auto-rows: 180px;
