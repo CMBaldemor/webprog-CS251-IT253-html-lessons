@@ -296,6 +296,7 @@ section {
 
 .about-text {
   flex: 1.2;
+  background-color: white;
 }
 
 .about-text h2 {
@@ -306,10 +307,6 @@ section {
   margin-top: 14px;
   line-height: 1.65;
   color: #04002c80;
-}
-
-.my-card .about-text {
-  background-color: white;
 }
 
 /* Right-side Card */
@@ -389,8 +386,8 @@ section {
   font-size: 0.9rem;
 }
 
-/* Responsive stacking below 768px */
-@media (width < 768px) {
+/* Responsive stacking below 1025px */
+@media (width < 1025px) {
   .home {
     flex-direction: column-reverse;
     text-align: center;
