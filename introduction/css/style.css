@@ -416,7 +416,7 @@ section {
 
 .project-card:hover {
   transform: translateY(-5px);
-  background-color: linear-gradient(#ffc928, #ff9f43);
+  background-color: #FFC928;
   border-color: #FFC928;
 }
 
