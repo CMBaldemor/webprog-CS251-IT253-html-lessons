@@ -115,21 +115,46 @@
                 <h2>Gallery</h2>
                 <hr>
             </div>
-            <div class="gallery-grid">
-                <figure class="gallery-item gallery-large">
+            <ul class="gallery-masonry">
+                <li class="gallery-card">
                     <img src="gallery/image.png" alt="Friends posing together at an arcade" loading="lazy">
-                </figure>
-                <figure class="gallery-item">
+                    <div class="gallery-caption">
+                        <span>Arcade hangout</span>
+                    </div>
+                </li>
+                <li class="gallery-card">
                     <img src="gallery/20260928_124401.jpg" alt="Portrait beside the water" loading="lazy">
-                </figure>
-                <figure class="gallery-item">
+                    <div class="gallery-caption">
+                        <span>By the water</span>
+                    </div>
+                </li>
+                <li class="gallery-card">
                     <img src="gallery/20261009_152911.jpg" alt="Friends taking a group photo" loading="lazy">
-                </figure>
-                <figure class="gallery-item">
+                    <div class="gallery-caption">
+                        <span>Group shot</span>
+                    </div>
+                </li>
+                <li class="gallery-card">
                     <img src="gallery/pfp2.jpg" alt="Outdoor portrait" loading="lazy">
-                </figure>
-            </div>
+                    <div class="gallery-caption">
+                        <span>Outdoors</span>
+                    </div>
+                </li>
+            </ul>
         </section>
+
+        <!-- Lightbox Preview -->
+        <div class="lightbox" aria-hidden="true">
+            <div class="lightbox-wrapper">
+                <header class="lightbox-header">
+                    <span class="lightbox-title"></span>
+                    <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+                </header>
+                <div class="lightbox-body">
+                    <img src="" alt="">
+                </div>
+            </div>
+        </div>
 
         <section id="contact" class="contact">
             <div class="contact-box my-card">
