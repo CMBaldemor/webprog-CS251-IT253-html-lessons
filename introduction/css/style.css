@@ -1,25 +1,73 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
   background-color: #04002c;
   color: white;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
 .my-header {
   position: sticky;
-  justify-content: space-between;
   top: 0;
   z-index: 1000;
-
-  color: white;
-
-  padding: 15px 30px;
-  height:30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 48px;
+  background-color: #04002c;
 }
 
-.my-header img {
-  height: 20px;
-  width: 20px;
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  height: 36px;
+  width: 36px;
+  object-fit: contain;
+}
+
+.brand h1 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  font-style: italic;
+  color: white;
+}
+
+/* Right side: Navigation links */
+.my-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.my-nav a {
+  color: #F5F4EE;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 20px;
+  border-radius: 999px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.my-nav a:hover {
+  color: #FFC928;
+}
+
+/* Active yellow pill */
+.my-nav a.active,
+.my-nav a.active:hover {
+  background-color: #FFC928;
+  color: #111315;
 }
 
 section {
-    scroll-margin-top: 90px;
+  scroll-margin-top: 90px;
 }
