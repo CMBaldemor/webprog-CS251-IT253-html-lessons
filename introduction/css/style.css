@@ -70,96 +70,287 @@ body {
   color: #FFC928;
 }
 
-/* Active yellow pill */
 .my-nav a.active,
 .my-nav a.active:hover {
   background-color: #FFC928;
   color: #111315;
 }
 
-section {
-  scroll-margin-top: 90px;
+html {
+  scroll-behavior: smooth;
 }
 
-/* Desktop defaults: hide mobile burger & close buttons */
-.menu-toggle,
-.drawer-close,
-.nav-overlay {
-  display: none;
+/* Shared Section Layout */
+.section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 90px 32px;
+  scroll-margin-top: 80px;
 }
 
-/* Mobile drawer below 768px */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.section h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #F5F4EE;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: #FFC928;
+  color: #111315;
+}
+
+.btn-secondary {
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  color: #F5F4EE;
+}
+
+.text-link {
+  color: #FFC928;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.hero-content {
+  max-width: 560px;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.hero .accent {
+  color: #FFC928;
+  display: block;
+}
+
+.hero .subtitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #7cc0ff;
+  margin-bottom: 16px;
+}
+
+.hero .description {
+  color: rgba(245, 244, 238, 0.85);
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.floating-art {
+  width: 220px;
+  max-width: 100%;
+  filter: drop-shadow(0 12px 30px rgba(255, 201, 40, 0.35));
+}
+
+/* About Section */
+.about {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.about-text p {
+  margin-top: 14px;
+  line-height: 1.65;
+  color: rgba(245, 244, 238, 0.88);
+}
+
+.role-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.badge {
+  background-color: rgba(52, 120, 246, 0.25);
+  border: 1px solid rgba(124, 192, 255, 0.35);
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Frosted Glass Cards */
+.glass-card {
+  background: rgba(8, 26, 58, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  padding: 26px;
+}
+
+.about-card ul {
+  list-style: none;
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Projects & Hobbies Grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background-color: #F5F4EE;
+  color: #111315;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+.card-banner {
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: white;
+  font-size: 1.05rem;
+}
+
+.banner-orange { background: linear-gradient(135deg, #ff7b29, #FFC928); color: #111315; }
+.banner-blue   { background: linear-gradient(135deg, #1d5fd6, #4da3ff); }
+.banner-royal  { background: linear-gradient(135deg, #2b44ff, #6b8cff); }
+
+.card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.card-body p {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: #e5e7eb;
+  color: #111315;
+}
+
+.hobby-card .tag {
+  background-color: rgba(255, 201, 40, 0.18);
+  color: #FFC928;
+}
+
+.hobby-card p {
+  margin-top: 10px;
+  color: rgba(245, 244, 238, 0.85);
+  line-height: 1.55;
+}
+
+/* Contact & Footer */
+.contact-box {
+  max-width: 640px;
+}
+
+.contact-box p {
+  margin: 12px 0 22px;
+  color: rgba(245, 244, 238, 0.85);
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.social-btn {
+  background-color: #3478F6;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 12px;
+}
+
+.my-footer {
+  text-align: center;
+  padding: 36px 20px;
+  color: rgba(245, 244, 238, 0.7);
+  font-size: 0.9rem;
+}
+
+/* Responsive stacking below 768px */
 @media (width < 768px) {
-  .my-header {
-    padding: 16px 24px;
-  }
-
-  /* Burger icon */
-  .menu-toggle {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 28px;
-    height: 20px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 0;
-  }
-
-  .menu-toggle span {
-    display: block;
-    height: 3px;
-    width: 100%;
-    background-color: #F5F4EE;
-    border-radius: 999px;
-  }
-
-  /* Slide-out drawer */
-  .my-nav {
-    position: fixed;
-    top: 0;
-    right: -260px;
-    width: 250px;
-    height: 100vh;
-    background-color: rgba(4, 0, 44, 0.95);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-left: 1px solid rgba(255, 255, 255, 0.12);
-    flex-direction: column;
-    align-items: stretch;
-    gap: 12px;
-    padding: 24px;
-    transition: right 0.25s ease;
-    z-index: 1100;
-  }
-
-  .my-nav.open {
-    right: 0;
-  }
-
-  .my-nav a {
+  .hero {
+    flex-direction: column-reverse;
     text-align: center;
+    padding-top: 48px;
   }
 
-  .drawer-close {
-    display: block;
-    align-self: flex-end;
-    background: none;
-    border: none;
-    color: #F5F4EE;
-    font-size: 1.75rem;
-    line-height: 1;
-    cursor: pointer;
-    margin-bottom: 8px;
+  .hero-buttons {
+    justify-content: center;
   }
 
-  /* Dimmed backdrop behind drawer */
-  .nav-overlay.open {
-    display: block;
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.5);
-    z-index: 900;
+  .about {
+    grid-template-columns: 1fr;
   }
 }
