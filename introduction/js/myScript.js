@@ -28,7 +28,11 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   navLinks.forEach(link => {
-    link.addEventListener('click', closeDrawer);
+    link.addEventListener('click', () => {
+      navLinks.forEach(item => item.classList.remove('active'));
+      link.classList.add('active');
+      closeDrawer();
+    });
   });
 
   const year = document.querySelector('#current-year');
