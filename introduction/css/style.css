@@ -152,7 +152,7 @@ body {
 }
 
 .hero .accent {
-  color: #FFC928;
+  color: #ffc928;
   display: block;
 }
 
@@ -178,7 +178,7 @@ body {
 .floating-art {
   width: 500px;
   max-width: 100%;
-  filter: drop-shadow(0 12px 30px rgba(255, 201, 40, 0.35));
+  border: 3px solid #ffc928;
 }
 
 /* About Section */
