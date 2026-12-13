@@ -29,7 +29,7 @@ body {
   align-items: center;
   padding: 20px 48px;
 
-  background-color: rgba(4, 0, 44, 0.55);
+  background-color: rgba(4, 0, 44, 0.705);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -131,8 +131,8 @@ body {
   font-weight: 600;
 }
 
-/* Hero Section */
-.hero {
+/* Home Section */
+.home {
   min-height: calc(100vh - 80px);
   display: flex;
   align-items: center;
@@ -140,36 +140,36 @@ body {
   gap: 48px;
 }
 
-.hero-content {
+.home-content {
   max-width: 560px;
 }
 
-.hero h1 {
+.home h1 {
   font-size: clamp(2.4rem, 5vw, 3.6rem);
   font-weight: 900;
   line-height: 1.1;
   margin-bottom: 16px;
 }
 
-.hero .accent {
+.home .accent {
   color: #ffc928;
   display: block;
 }
 
-.hero .subtitle {
+.home .subtitle {
   font-size: 1.15rem;
   font-weight: 700;
   color: #7cc0ff;
   margin-bottom: 16px;
 }
 
-.hero .description {
+.home .description {
   color: rgba(245, 244, 238, 0.85);
   line-height: 1.6;
   margin-bottom: 28px;
 }
 
-.hero-buttons {
+.home-buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
@@ -340,7 +340,7 @@ body {
 
 /* Responsive stacking below 768px */
 @media (width < 768px) {
-  .hero {
+  .home {
     flex-direction: column-reverse;
     text-align: center;
     padding-top: 48px;
