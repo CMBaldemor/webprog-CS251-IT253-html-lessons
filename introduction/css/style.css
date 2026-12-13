@@ -208,12 +208,12 @@ body {
 
 .btn-primary {
   background-color: #FFC928;
+  border: 1.5px solid #FFC928;
   color: #111315;
 }
 
 .btn-secondary {
-  border: 1.5px solid rgba(255, 255, 255, 0.35);
-  color: #F5F4EE;
+  border: 1.5px solid rgb(255, 255, 255);
 }
 
 .text-link {
