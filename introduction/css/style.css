@@ -589,3 +589,21 @@ section {
     padding: 28px 20px;
   }
 }
+
+/* Match section spacing and card treatment */
+#home {
+  margin: 10px auto;
+}
+
+.about-education {
+  background: rgba(4, 0, 44, 0.5);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.gallery-item img {
+  object-fit: contain;
+  object-position: center;
+}
