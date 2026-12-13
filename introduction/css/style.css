@@ -251,7 +251,6 @@ body {
   font-weight: 900;
   line-height: 1.1;
   margin-bottom: 16px;
-  transform: rotate(-3deg);
 }
 
 .home .accent {
@@ -339,7 +338,7 @@ body {
   gap: 10px;
 }
 
-/* Projects & Hobbies Grid */
+/* Projects Grid */
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
