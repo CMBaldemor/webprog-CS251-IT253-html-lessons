@@ -407,3 +407,185 @@ section {
     width: 100%;
   }
 }
+
+/* Portfolio sections */
+.about-text,
+.about-education {
+  padding: 28px;
+}
+
+.about-education {
+  flex: 1;
+  background: rgba(8, 26, 58, 0.75);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.section-heading {
+  margin-bottom: 24px;
+}
+
+.section-heading h2 {
+  margin-bottom: 8px;
+}
+
+.section-heading p {
+  color: rgba(245, 244, 238, 0.75);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 201, 40, 0.55);
+}
+
+.project-icon {
+  display: grid;
+  place-items: center;
+  min-height: 135px;
+  background: linear-gradient(135deg, #ffc928, #ff9f43);
+  color: #111315;
+  font-size: 3.2rem;
+  font-weight: 900;
+}
+
+.project-icon-alt {
+  background: linear-gradient(135deg, #a78bfa, #6d8cff);
+  color: white;
+}
+
+.project-icon-blue {
+  background: linear-gradient(135deg, #3478f6, #36c5f0);
+  color: white;
+}
+
+.project-content {
+  padding: 20px;
+}
+
+.project-tag {
+  color: #ffc928;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.project-content h3 {
+  margin: 7px 0 8px;
+  font-size: 1.25rem;
+}
+
+.project-content p {
+  color: rgba(245, 244, 238, 0.78);
+  line-height: 1.55;
+  font-size: 0.92rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 220px;
+  gap: 16px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background: rgba(4, 0, 44, 0.5);
+}
+
+.gallery-large {
+  grid-row: span 2;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.contact {
+  display: flex;
+  justify-content: center;
+}
+
+.contact-box {
+  width: 100%;
+  max-width: 640px;
+  padding: 36px;
+  text-align: center;
+}
+
+.contact-box h2 {
+  font-size: 3rem;
+}
+
+.social-links {
+  justify-content: center;
+}
+
+.social-btn {
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.social-btn:hover {
+  background-color: #235fc9;
+  transform: translateY(-2px);
+}
+
+.my-nav a:focus-visible,
+.btn:focus-visible,
+.social-btn:focus-visible,
+.menu-toggle:focus-visible,
+.drawer-close:focus-visible {
+  outline: 3px solid #ffc928;
+  outline-offset: 3px;
+}
+
+@media (width < 768px) {
+  .about-text,
+  .about-education {
+    padding: 22px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 180px;
+  }
+
+  .gallery-large {
+    grid-row: span 1;
+  }
+
+  .section-heading h2,
+  .contact-box h2 {
+    font-size: 2.4rem;
+  }
+
+  .contact-box {
+    padding: 28px 20px;
+  }
+}
