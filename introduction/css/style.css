@@ -20,6 +20,7 @@ body {
   background-attachment: fixed;
 }
 
+/*---HEADER---*/
 .my-header {
   position: sticky;
   top: 0;
@@ -350,7 +351,7 @@ body {
     width: 300px;
   }
 
-  .hero-buttons {
+  .home-buttons {
     justify-content: center;
   }
 
