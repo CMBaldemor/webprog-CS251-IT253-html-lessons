@@ -168,12 +168,15 @@ body {
 }
 
 /* Shared Section Layout */
-.section {
+section {
   width: 100%;
   max-width: 90%;
   margin: 10px auto;
   padding: 90px 24px;
   scroll-margin-top: 80px;
+}
+
+.section {
   background-color: rgba(4, 0, 44, 0.5);
   border: 2px solid rgba(255, 255, 255, 0.1);
   border-radius: 10px;
@@ -187,7 +190,7 @@ body {
 }
 
 .section h2 {
-  font-size: 2rem;
+  font-size: 3rem;
   font-weight: 800;
   color: #F5F4EE;
 }
