@@ -267,6 +267,10 @@ body {
   margin-bottom: 16px;
 }
 
+.home hr {
+  margin-bottom: 16px;
+}
+
 .home .description {
   color: rgba(245, 244, 238, 0.85);
   line-height: 1.6;
