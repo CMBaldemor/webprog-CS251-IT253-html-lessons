@@ -80,3 +80,86 @@ body {
 section {
   scroll-margin-top: 90px;
 }
+
+/* Desktop defaults: hide mobile burger & close buttons */
+.menu-toggle,
+.drawer-close,
+.nav-overlay {
+  display: none;
+}
+
+/* Mobile drawer below 768px */
+@media (width < 768px) {
+  .my-header {
+    padding: 16px 24px;
+  }
+
+  /* Burger icon */
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .menu-toggle span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #F5F4EE;
+    border-radius: 999px;
+  }
+
+  /* Slide-out drawer */
+  .my-nav {
+    position: fixed;
+    top: 0;
+    right: -260px;
+    width: 250px;
+    height: 100vh;
+    background-color: rgba(4, 0, 44, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-left: 1px solid rgba(255, 255, 255, 0.12);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 24px;
+    transition: right 0.25s ease;
+    z-index: 1100;
+  }
+
+  .my-nav.open {
+    right: 0;
+  }
+
+  .my-nav a {
+    text-align: center;
+  }
+
+  .drawer-close {
+    display: block;
+    align-self: flex-end;
+    background: none;
+    border: none;
+    color: #F5F4EE;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    margin-bottom: 8px;
+  }
+
+  /* Dimmed backdrop behind drawer */
+  .nav-overlay.open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1050;
+  }
+}
