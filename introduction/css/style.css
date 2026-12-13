@@ -354,7 +354,7 @@ section {
   display:flex;
   align-items: center;
   gap: 16px;
-  
+
   margin-bottom: 24px;
   color: #FFC928;
 }
@@ -374,9 +374,6 @@ section {
 
 /* Projects */
 
-.projects {
- 
-}
 .project-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -390,27 +387,12 @@ section {
 
 .project-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(255, 201, 40, 0.55);
+  background-color: linear-gradient(#ffc928, #ff9f43);
+  color:#04002c;
 }
 
-.project-icon {
-  display: grid;
-  place-items: center;
-  min-height: 135px;
-  background: linear-gradient(135deg, #ffc928, #ff9f43);
-  color: #111315;
-  font-size: 3.2rem;
-  font-weight: 900;
-}
-
-.project-icon-alt {
-  background: linear-gradient(135deg, #a78bfa, #6d8cff);
-  color: white;
-}
-
-.project-icon-blue {
-  background: linear-gradient(135deg, #3478f6, #36c5f0);
-  color: white;
+.project-image {
+  width:100%;
 }
 
 .project-content {
