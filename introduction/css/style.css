@@ -372,30 +372,7 @@ section {
   font-size: 0.9rem;
 }
 
-/* Responsive stacking below 1025px */
-@media (width < 1025px) {
-  .home {
-    flex-direction: column-reverse;
-    text-align: center;
-    padding-top: 48px;
-  }
 
-  .floating-art {
-    width: 300px;
-  }
-
-  .home-buttons {
-    justify-content: center;
-  }
-
-  .about {
-    flex-direction: column;
-  }
-
-  .glass-card {
-    width: 100%;
-  }
-}
 
 /* Portfolio sections */
 .about-text,
@@ -405,10 +382,6 @@ section {
 
 .about-education {
   flex: 1;
-  background: rgba(8, 26, 58, 0.75);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-color: rgba(255, 255, 255, 0.14);
 }
 
 .section-heading {
@@ -550,10 +523,30 @@ section {
   outline-offset: 3px;
 }
 
+/* Responsive stacking below 1025px */
+@media (width < 1025px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 48px;
+  }
+
+  .floating-art {
+    width: 300px;
+  }
+
+  .home-buttons {
+    justify-content: center;
+  }
+
+  .about {
+    flex-direction: column;
+  }
+}
+
 @media (width < 768px) {
   .about-text,
   .about-education {
-    padding: 22px;
     margin: auto;
   }
 
@@ -579,26 +572,3 @@ section {
     padding: 28px 20px;
   }
 }
-
-/* Match section spacing and card treatment */
-#home {
-  margin: 10px auto;
-}
-
-.about-education {
-  background: rgba(4, 0, 44, 0.5);
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-  border: 2px solid rgba(255, 255, 255, 0.1);
-  border-radius: 10px;
-}
-
-.gallery-item img {
-  object-fit: contain;
-  object-position: center;
-}
-
-.gallery-item:hover img {
-  transform: none;
-}
-
