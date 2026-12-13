@@ -42,16 +42,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const sections = document.querySelectorAll('main section[id]');
   const updateActiveLink = () => {
-    let currentId = 'home';
-    sections.forEach(section => {
-      if (section.getBoundingClientRect().top <= 120) {
-        currentId = section.id;
-      }
-    });
-    navLinks.forEach(link => {
-      link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
-    });
-  };
+  let currentId = 'home';
+
+  sections.forEach(section => {
+    if (section.getBoundingClientRect().top <= 140) {
+      currentId = section.id;
+    }
+  });
+
+  const nearBottom =
+    window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+  if (nearBottom && document.querySelector('#contact')) {
+    currentId = 'contact';
+  }
+
+  navLinks.forEach(link => {
+    link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+  });
+};
+});
 
   window.addEventListener('scroll', updateActiveLink, { passive: true });
   updateActiveLink();
@@ -99,24 +108,4 @@ document.addEventListener('DOMContentLoaded', () => {
       closeLightbox();
     }
   });
-
-  const updateActiveLink = () => {
-  let currentId = 'home';
-
-  sections.forEach(section => {
-    if (section.getBoundingClientRect().top <= 140) {
-      currentId = section.id;
-    }
-  });
-
-  const nearBottom =
-    window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
-  if (nearBottom && document.querySelector('#contact')) {
-    currentId = 'contact';
-  }
-
-  navLinks.forEach(link => {
-    link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
-  });
-};
 });
