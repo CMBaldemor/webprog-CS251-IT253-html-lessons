@@ -565,6 +565,7 @@ section {
   .about-text,
   .about-education {
     padding: 22px;
+    margin: auto;
   }
 
   .project-grid {
@@ -611,3 +612,4 @@ section {
 .gallery-item:hover img {
   transform: none;
 }
+
