@@ -302,7 +302,7 @@ section {
   max-width: 1200px;
 }
 
-.about-text p {
+.about-text p, .about-text li {
   margin-top: 14px;
   line-height: 1.65;
   color: rgba(245, 244, 238, 0.88);
@@ -311,6 +311,7 @@ section {
 .role-badges {
   display: flex;
   flex-wrap: wrap;
+  flex-direction: column;
   gap: 10px;
   margin-top: 24px;
 }
