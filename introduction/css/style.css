@@ -245,7 +245,7 @@ section {
 }
 
 .home-content {
-  max-width: 560px;
+  max-width: 600px;
 }
 
 .home h1 {
@@ -296,7 +296,7 @@ section {
 /* About Section */
 .about {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: 1.5fr 1fr;
   gap: 36px;
   align-items: center;
 }
