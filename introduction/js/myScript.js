@@ -6,30 +6,30 @@ document.addEventListener('DOMContentLoaded', () => {
   const navOverlay = document.querySelector('.nav-overlay');
 
   const openDrawer = () => {
-    navDrawer.classList.add('open');
-    navOverlay.classList.add('open');
-    menuToggle.setAttribute('aria-expanded', 'true');
+    navDrawer?.classList.add('open');
+    navOverlay?.classList.add('open');
+    menuToggle?.setAttribute('aria-expanded', 'true');
   };
 
   const closeDrawer = () => {
-    navDrawer.classList.remove('open');
-    navOverlay.classList.remove('open');
-    menuToggle.setAttribute('aria-expanded', 'false');
+    navDrawer?.classList.remove('open');
+    navOverlay?.classList.remove('open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
   };
 
-  menuToggle.addEventListener('click', openDrawer);
-  drawerClose.addEventListener('click', closeDrawer);
-  navOverlay.addEventListener('click', closeDrawer);
+  menuToggle?.addEventListener('click', openDrawer);
+  drawerClose?.addEventListener('click', closeDrawer);
+  navOverlay?.addEventListener('click', closeDrawer);
 
-  document.addEventListener('keydown', event => {
+  document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') {
       closeDrawer();
     }
   });
 
-  navLinks.forEach(link => {
+  navLinks.forEach((link) => {
     link.addEventListener('click', () => {
-      navLinks.forEach(item => item.classList.remove('active'));
+      navLinks.forEach((item) => item.classList.remove('active'));
       link.classList.add('active');
       closeDrawer();
     });
@@ -42,30 +42,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const sections = document.querySelectorAll('main section[id]');
   const updateActiveLink = () => {
-  let currentId = 'home';
+    let currentId = 'home';
 
-  sections.forEach(section => {
-    if (section.getBoundingClientRect().top <= 140) {
-      currentId = section.id;
+    sections.forEach((section) => {
+      if (section.getBoundingClientRect().top <= 140) {
+        currentId = section.id;
+      }
+    });
+
+    const nearBottom =
+      window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+    if (nearBottom && document.querySelector('#contact')) {
+      currentId = 'contact';
     }
-  });
 
-  const nearBottom =
-    window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
-  if (nearBottom && document.querySelector('#contact')) {
-    currentId = 'contact';
-  }
-
-  navLinks.forEach(link => {
-    link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
-  });
-};
-});
+    navLinks.forEach((link) => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+    });
+  };
 
   window.addEventListener('scroll', updateActiveLink, { passive: true });
   updateActiveLink();
 
-  //Gallery
+  // Gallery Lightbox
   const galleryCards = document.querySelectorAll('.gallery-card');
   const lightbox = document.querySelector('.lightbox');
   const lightboxImg = lightbox?.querySelector('.lightbox-body img');
@@ -74,11 +73,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const openLightbox = (card) => {
     const img = card.querySelector('img');
-    const captionText = card.querySelector('.gallery-caption span')?.textContent || img.alt;
+    const captionText = card.querySelector('.gallery-caption span')?.textContent || img?.alt || '';
     if (!lightbox || !lightboxImg || !img) return;
 
     lightboxImg.src = img.src;
-    lightboxImg.alt = img.alt;
+    lightboxImg.alt = img.alt || '';
     if (lightboxTitle) lightboxTitle.textContent = captionText;
 
     lightbox.classList.add('show');
