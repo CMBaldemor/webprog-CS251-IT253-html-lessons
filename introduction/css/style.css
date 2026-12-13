@@ -237,7 +237,7 @@ body {
   min-height: calc(100vh - 80px);
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-evenly;
   gap: 48px;
 }
 
