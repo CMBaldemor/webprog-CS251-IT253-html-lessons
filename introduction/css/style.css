@@ -259,7 +259,7 @@ section {
 .home .accent {
   color: #ffc928;
   display: block;
-  
+  font-size: 120%;
 }
 
 .home .subtitle {
