@@ -607,3 +607,7 @@ section {
   object-fit: contain;
   object-position: center;
 }
+
+.gallery-item:hover img {
+  transform: none;
+}
