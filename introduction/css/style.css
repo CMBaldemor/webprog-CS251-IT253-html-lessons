@@ -8,6 +8,11 @@ body {
   background-color: #04002c;
   color: white;
   font-family: system-ui, -apple-system, sans-serif;
+  background-image: url("images/space-wallpaper.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 .my-header {
