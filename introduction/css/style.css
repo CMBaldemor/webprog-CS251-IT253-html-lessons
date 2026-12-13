@@ -212,8 +212,18 @@ body {
   color: #111315;
 }
 
+.btn-primary:hover {
+  background-color: #ffdc72;
+}
+
 .btn-secondary {
-  border: 1.5px solid rgb(255, 255, 255);
+  border: 1.5px solid white;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: white;
+  color: black;
 }
 
 .text-link {
@@ -240,17 +250,19 @@ body {
   font-weight: 900;
   line-height: 1.1;
   margin-bottom: 16px;
+  transform:translate3d(5px)
 }
 
 .home .accent {
   color: #ffc928;
   display: block;
+  scale: 110%;
 }
 
 .home .subtitle {
   font-size: 1.15rem;
   font-weight: 700;
-  color: #7cc0ff;
+  color: #ffffff;
   margin-bottom: 16px;
 }
 
@@ -270,6 +282,7 @@ body {
   width: 500px;
   max-width: 100%;
   border: 3px solid #ffc928;
+  border-radius: 10px;
 }
 
 /* About Section */
