@@ -351,7 +351,7 @@ section {
 /* Section Headings */
 
 .section-heading {
-  display:flex;
+  display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px;
@@ -367,6 +367,7 @@ section {
 }
 
 .section-heading hr {
+  flex: 1;
   border: none;
   height: 3px;
   background-color: #FFC928;
@@ -383,17 +384,11 @@ section {
 
 .project-card {
   overflow: hidden;
-  transition: transform 0.2s, border-color 0.2s;
-}
-
-.project-card:hover {
-  transform: translateY(-5px);
-  background-color: linear-gradient(#ffc928, #ff9f43);
-  color:#04002c;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 
 .project-image {
-  max-width:100%;
+  max-width: 100%;
 }
 
 .project-content {
@@ -419,6 +414,22 @@ section {
   font-size: 0.92rem;
 }
 
+.project-card:hover {
+  transform: translateY(-5px);
+  background-color: linear-gradient(#ffc928, #ff9f43);
+  border-color: #FFC928;
+}
+
+.project-card:hover h3,
+.project-card:hover p {
+  color: #04002c;
+}
+
+.project-card:hover .project-tag {
+  background-color: rgba(4, 0, 44, 0.14);
+  color: #04002c;
+  border-color: rgba(4, 0, 44, 0.3);
+}
 
 /* Gallery */
 .gallery-grid {
