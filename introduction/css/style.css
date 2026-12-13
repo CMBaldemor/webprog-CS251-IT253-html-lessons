@@ -21,7 +21,7 @@ body {
   background-attachment: fixed;
 }
 
-/*---HEADER---*/
+/*---HEADER NAV---*/
 .my-header {
   position: sticky;
   top: 0;
@@ -172,11 +172,11 @@ section {
   width: 100%;
   max-width: 90%;
   margin: 10px auto;
-  padding: 40px 24px;
   scroll-margin-top: 80px;
 }
 
 .my-card {
+  padding: 40px 24px;
   background-color: rgba(4, 0, 44, 0.5);
   border: 2px solid rgba(255, 255, 255, 0.1);
   border-radius: 10px;
