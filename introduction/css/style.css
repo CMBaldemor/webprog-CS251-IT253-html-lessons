@@ -548,9 +548,12 @@ section {
 
 
 
+/* Contact */
+
 /* Contact Icon Buttons */
 .contact-box {
-  width: 100%
+  width: 100%;
+  text-align: center;
 }
 
 .contact .social-links {
@@ -579,21 +582,14 @@ section {
   width: 100%;
   height: 100%;
   object-fit: contain;
+  filter: brightness(0) invert(1);
+  transition: filter 0.2s ease;
 }
 
 .contact .social-btn.icon-btn:hover {
   transform: translateY(-3px);
   background-color: #FFC928;
   border-color: #FFC928;
-}
-
-.contact .social-btn.icon-btn img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  filter: brightness(0) invert(1);
-  transition: filter 0.2s ease;
 }
 
 .contact .social-btn.icon-btn:hover img {
@@ -606,6 +602,7 @@ section {
   color: rgba(245, 244, 238, 0.7);
   font-size: 0.9rem;
 }
+
 
 
 .my-nav a:focus-visible,
