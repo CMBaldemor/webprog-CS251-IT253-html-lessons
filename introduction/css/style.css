@@ -288,35 +288,63 @@ section {
 
 /* About Section */
 .about {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
   gap: 36px;
-  align-items: center;
-  max-width: 1200px;
 }
 
-.about-text p, .about-text li {
+.about-text {
+  flex: 1.2;
+}
+
+.about-text p {
   margin-top: 14px;
   line-height: 1.65;
   color: rgba(245, 244, 238, 0.88);
 }
 
-.role-badges {
+/* Right-side Card */
+.glass-card {
+  flex: 1;
+  background: rgba(8, 26, 58, 0.75);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  padding: 26px;
+}
+
+.role-badges h3 {
+  font-size: 1.2rem;
+  color: #FFC928;
+  margin-bottom: 10px;
+}
+
+.role-badges h3:not(:first-child) {
+  margin-top: 22px;
+}
+
+.role-badges ol {
+  padding-left: 20px;
   display: flex;
-  flex-wrap: wrap;
   flex-direction: column;
   gap: 10px;
-  margin-top: 24px;
+}
+
+.role-badges li {
+  line-height: 1.5;
 }
 
 .badge {
+  display: inline-block;
+  margin-left: 6px;
   background-color: rgba(52, 120, 246, 0.25);
   border: 1px solid rgba(124, 192, 255, 0.35);
-  padding: 8px 16px;
-  border-radius: 12px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.82rem;
   font-weight: 600;
-  font-size: 0.9rem;
-  margin: 10px 0px;
 }
 
 /* Projects Grid */
@@ -455,5 +483,11 @@ section {
 
   .about {
     grid-template-columns: 1fr;
+    flex-direction: column;
+
+  }
+
+  .glass-card {
+    width: 100%;
   }
 }
