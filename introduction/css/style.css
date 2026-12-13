@@ -180,8 +180,7 @@ section {
 .my-card {
   padding: 40px 24px;
   background-color: rgba(4, 0, 44, 0.5);
-  border: 4px solid white;
-  border-radius: 10px;
+  border-radius: 15px;
 }
 
 .my-card h2 {
@@ -277,8 +276,8 @@ section {
 .floating-art {
   width: 500px;
   max-width: 100%;
-  border: 3px solid #ffc928;
-  border-radius: 10px;
+  border: 5px solid #ffc928;
+  border-radius: 15px;
   box-shadow: 6px 6px 0px #ffc928;
 }
 
@@ -349,21 +348,35 @@ section {
   padding: 28px;
 }
 
+/* Section Headings */
 
-
-/* Project */
 .section-heading {
+  display:flex;
+  align-items: center;
+  gap: 16px;
+  
   margin-bottom: 24px;
+  color: #FFC928;
 }
 
 .section-heading h2 {
-  margin-bottom: 8px;
+  margin-bottom: 10px;
+  font-size: 3rem;
+  font-weight: 800;
 }
 
-.section-heading p {
-  color: rgba(245, 244, 238, 0.75);
+.section-heading hr {
+  border: none;
+  height: 3px;
+  background-color: #FFC928;
+  border-radius: 999px;
 }
 
+/* Projects */
+
+.projects {
+ 
+}
 .project-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
