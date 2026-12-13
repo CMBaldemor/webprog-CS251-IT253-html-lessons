@@ -353,6 +353,7 @@ section {
 .section-heading {
   display:flex;
   align-items: center;
+  justify-content: center;
   gap: 16px;
 
   margin-bottom: 24px;
