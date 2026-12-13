@@ -4,6 +4,10 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   min-height: 100vh;
   background-color: #04002c;
@@ -74,10 +78,6 @@ body {
 .my-nav a.active:hover {
   background-color: #FFC928;
   color: #111315;
-}
-
-html {
-  scroll-behavior: smooth;
 }
 
 /* Shared Section Layout */
@@ -176,7 +176,7 @@ html {
 }
 
 .floating-art {
-  width: 220px;
+  width: 500px;
   max-width: 100%;
   filter: drop-shadow(0 12px 30px rgba(255, 201, 40, 0.35));
 }
@@ -344,6 +344,10 @@ html {
     flex-direction: column-reverse;
     text-align: center;
     padding-top: 48px;
+  }
+
+  .floating-art {
+    width: 300px;
   }
 
   .hero-buttons {
