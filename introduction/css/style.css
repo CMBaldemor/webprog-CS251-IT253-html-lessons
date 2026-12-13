@@ -91,7 +91,7 @@ body {
   display: none;
 }
 
-/* Mobile Drawer (< 768px) */
+/* Mobile Drawer (< 824px) */
 @media (width < 824px) {
   .my-header {
     padding: 16px 24px;
@@ -171,10 +171,11 @@ body {
 section {
   width: 100%;
   max-width: 90%;
-  margin: 10px auto;
+  margin: 20px auto;
   scroll-margin-top: 80px;
 }
 
+/* Cards */
 .my-card {
   padding: 40px 24px;
   background-color: rgba(4, 0, 44, 0.5);
@@ -220,12 +221,6 @@ section {
 .btn-secondary:hover {
   background-color: white;
   color: black;
-}
-
-.text-link {
-  color: #FFC928;
-  text-decoration: none;
-  font-weight: 600;
 }
 
 /* Home Section */
@@ -289,7 +284,7 @@ section {
 /* About Section */
 .about {
   display: flex;
-  align-items: flex-start;
+  align-items: stretch;
   justify-content: space-between;
   gap: 36px;
 }
@@ -309,16 +304,7 @@ section {
   color: #04002c;
 }
 
-/* Right-side Card */
-.glass-card {
-  flex: 1;
-  background: rgba(8, 26, 58, 0.75);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 18px;
-  padding: 26px;
-}
+/* About Education */
 
 .about-education h3 {
   font-size: 1.2rem;
@@ -403,9 +389,7 @@ section {
   }
 
   .about {
-    grid-template-columns: 1fr;
     flex-direction: column;
-
   }
 
   .glass-card {
