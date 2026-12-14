@@ -435,7 +435,6 @@ section {
 }
 
 /* Gallery */
-/* Masonry Gallery */
 .gallery-masonry {
   list-style: none;
   columns: 4 280px;
@@ -552,11 +551,15 @@ section {
 
 /* Contact */
 
-/* Contact Icon Buttons */
-.contact-box {
-  width: 100%;
+.my-footer {
   text-align: center;
+  color: rgba(245, 244, 238, 0.7);
+  font-size: 0.9rem;
+  padding: 40px 24px;
+  background-color: rgba(4, 0, 44, 0.5);
 }
+
+/* Contact Icon Buttons */
 
 .contact .social-links {
   display: flex;
@@ -598,12 +601,7 @@ section {
   filter: brightness(0);
 }
 
-.my-footer {
-  text-align: center;
-  padding: 36px 20px;
-  color: rgba(245, 244, 238, 0.7);
-  font-size: 0.9rem;
-}
+
 
 
 
