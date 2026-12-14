@@ -378,6 +378,12 @@ section {
   gap: 20px;
 }
 
+.project-grid a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
