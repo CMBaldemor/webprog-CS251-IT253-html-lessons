@@ -633,8 +633,7 @@ section {
 
 @media (width < 768px) {
 
-  .about-text,
-  .about-education {
+  .about-text {
     margin: auto;
   }
 
