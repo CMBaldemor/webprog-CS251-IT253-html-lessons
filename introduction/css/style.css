@@ -643,7 +643,11 @@ section {
   }
   #project .project-card img {
     align-self: center;
-    max-height: 40vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    max-width: 140px;
+    max-height: 110px;
   }
   .gallery-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
