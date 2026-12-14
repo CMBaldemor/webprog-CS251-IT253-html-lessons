@@ -347,21 +347,23 @@ section {
 /* Skills */
 
 #skills {
-  background-color: #ffffff;
+  background-color: #FFC928;
 }
 
 .skills {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
   flex-direction: row;
   align-content: flex-start;
   justify-content: center;
   max-width: 300px;
+  width:100%
 }
 
 .skills h3 {
   font-size: 1.25rem;
-  color: #FFC928;
+  color: #ffffff;
 }
 
 .skill-item {
